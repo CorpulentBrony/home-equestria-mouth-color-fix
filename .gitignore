@@ -1,0 +1,9 @@
+# Local Godot 4.5 build harness & build outputs (not part of the mod source)
+tools/
+world/
+dist/
+project.godot
+build.ps1
+.godot/
+*.uid
+*.pck

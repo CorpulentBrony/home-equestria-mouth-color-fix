@@ -1,0 +1,9 @@
+{
+	"id": "mouth_color_fix",
+	"name": "Mouth Color Fix",
+	"version": "1.0.0",
+	"author": "TwifagAnon",
+	"description": "Recolors pony tongues (#EF6F2F) and inner mouths (#BB1C76) while keeping automatic cel shading.",
+	"game_version": "0.3.2",
+	"entry": "res://mods/mouth_color_fix/main.gd"
+}
