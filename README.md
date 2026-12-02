@@ -2,6 +2,8 @@
 
 A lightweight mod for [**Home: Equestria**](https://github.com/homedevanon/home-equestria) by **TwifagAnon** that recolors pony tongues and inner mouths to match show mouth colors.
 
+![In-game preview on Twilight Sparkle](preview.jpg)
+
 ## What it changes
 
 - **Tongue:** `#EF6F2F` (with automatic per-pony cel shadow shading)
@@ -37,3 +39,5 @@ To customize the colors, edit `TONGUE_COLOR` and `INNER_MOUTH_COLOR` at the top 
 ## License
 
 Released into the public domain under the [Unlicense](LICENSE).
+
+AI disclosure: see [AI_DISCLOSURE.md](./AI_DISCLOSURE.md).
